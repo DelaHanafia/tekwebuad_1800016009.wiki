@@ -1,4 +1,4 @@
-Welcome to the tekwebuad_1800016009 wiki!
+![](https://github.com/DelaHanafia/tekwebuad_1800016009/issues/1#issue-583475870)Welcome to the tekwebuad_1800016009 wiki!
 1. Ulasan mengenai teknologi NodeJS!
 NodeJS adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bahasa pemrograman JavaScript. Jika JavaScript sebagai bahasa pemrograman yang berjalan disisi client/browser saja, NodeJS ada melengkapi JavaScript sehingga bisa juga berlaku sebagai bahasa pemrograman yang berjalan di sisi server seperti PHP,Ruby,Perl, dsb. NodeJS memiliki server HTTP sendiri untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx. NodeJs juga dapat menangani ribuan koneksi secara bersamaan dengan sumber daya yang terbatas.
 NodeJS bekerja di sisi server dengan sifat non-blocking, berjalan dengan basis even (event-driven). 
