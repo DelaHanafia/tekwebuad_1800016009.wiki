@@ -12,4 +12,5 @@ System Type : 64-bit operating system, x64 based processor
 3. Langkah-langkah instalasi NodeJS : 
 a. Download NodeJS installer pada website resminya di https://nodejs.org/download/
 b. Jalankan file msi yang sudah di download
-c. 
+c. Restart komputer/laptop agar NodeJS dapat terinstall dengan sempurna
+d. Kemudian untuk mengetahui versi NodeJS dan npm yang terinstall dapat dengan buka Command Prompt ketik node -v lalu npm -v
