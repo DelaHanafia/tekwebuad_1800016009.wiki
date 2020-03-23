@@ -27,6 +27,7 @@ Langkah-langkah upload file ke dalam github :
 2. Pada file halamanutama.html klik kanan git bash here, jika tidak ada silahkan download di https//:git-scm.com
 3. Masukkan file kedalam git bash here
 
-![7](https://user-images.githubusercontent.com/62319882/77313786-11f32e00-6d37-11ea-9121-a7353e2bff00.jpg)
+![7](https://user-images.githubusercontent.com/62319882/77317636-25ee5e00-6d3e-11ea-8011-fe720420b7d9.jpg)
+
 
 
