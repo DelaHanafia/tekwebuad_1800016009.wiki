@@ -1,2 +1,6 @@
 Langkah-langkah Instalasi Angular :
 1. Sudah memasang aplikasi NodeJS
+![Prak1](https://user-images.githubusercontent.com/62319882/77299626-57a3fc80-6d1f-11ea-87f1-9e83585c33ed.JPG)
+2. Selanjutnya masuk ke dalam cmd (tekan windows + R pada keyboard), lakukan instalasi angular dengan masukkan perintah npm install -g @angular/cli
+3. Kemudian enter dan tunggu hingga aplikasi selesai terinstal
+
