@@ -25,6 +25,7 @@ Kita pastikan apakah benar-benar telah masuk kedalam angular atau belum
 Langkah-langkah upload file ke dalam github :
 1. Buat akun github, kemudian klik New Repository
 2. Pada file halamanutama.html klik kanan git bash here, jika tidak ada silahkan download di https//:git-scm.com
-3. 
+3. Masukkan file kedalam git bash here
+
 
 
