@@ -22,6 +22,7 @@ c. Pada local project>tekweb1800016009>src>app> edit app.module , seperti ini:
 ![12](https://user-images.githubusercontent.com/62319882/77916896-0322f300-72c4-11ea-9b90-c28b4ef5836b.jpg)
 
 d. kemudian edit juga pada bagian app-routing.module.ts untuk memberikan link pada tiap-tiap halaman
+
 ![13](https://user-images.githubusercontent.com/62319882/77917137-5ac15e80-72c4-11ea-9247-c188f85ee132.jpg)
 
 e. Lalu liat hasilnya pada localhost:4200/home
