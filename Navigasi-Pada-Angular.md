@@ -34,7 +34,7 @@ e. Lalu liat hasilnya pada localhost:4200/home
 ![15](https://user-images.githubusercontent.com/62319882/77917516-dae7c400-72c4-11ea-892a-fdc6a15823f2.jpg)
 
 ## 3. Jika sudah jangan lupa up project ke github
-![17](https://user-images.githubusercontent.com/62319882/77920043-251e7480-72c8-11ea-957b-71394dbdea6e.jpg)
+![18](https://user-images.githubusercontent.com/62319882/77931738-c8768600-72d6-11ea-98da-ef210ba342aa.jpg)
 
 
 
