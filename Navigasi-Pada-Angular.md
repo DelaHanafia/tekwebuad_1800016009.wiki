@@ -6,9 +6,16 @@
 ## 2. Pembuatan Navigasi
 a. Pada tekweb1800016009 masuk ke git bash dengan klik kanan git bash here.
 Masukkan perintah ng generate component pages/home untuk halaman Home, ng generate component pages/student untuk halaman Student, ng generate component pages/teacher untuk halaman Teacher
+
 ![1](https://user-images.githubusercontent.com/62319882/77916375-2ac58b80-72c3-11ea-82c3-9b63eab2c54a.jpg)
 
+Pastikan telah ada file seperti ini :
+
+![16](https://user-images.githubusercontent.com/62319882/77917810-344ff300-72c5-11ea-8db6-0847c0d15ed4.jpg)
+
+
 b. Pada local project>tekweb1800016009>src>app> edit app.component menggantinya dengan halaman-utama.html
+
 ![11](https://user-images.githubusercontent.com/62319882/77916653-960f5d80-72c3-11ea-8960-05fd017119ee.jpg)
 
 c. Pada local project>tekweb1800016009>src>app> edit app.module , seperti ini:
