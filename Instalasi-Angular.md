@@ -29,5 +29,8 @@ Langkah-langkah upload file ke dalam github :
 
 ![7](https://user-images.githubusercontent.com/62319882/77317636-25ee5e00-6d3e-11ea-8011-fe720420b7d9.jpg)
 
+## Hasilnya seperti ini :
+
+
 
 
